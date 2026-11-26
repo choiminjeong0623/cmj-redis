@@ -1,0 +1,21 @@
+# ⚠️ 예시 설정
+spring:
+  application:
+    name: cmj-redis
+  datasource:
+    url: jdbc:oracle:thin:@//oracle:1521/CMJ
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  data:
+    redis:
+      host: redis
+      port: 6379
+
+server:
+  port: 8090
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health   # 상태 확인만 엶 — 업무용 API는 없음

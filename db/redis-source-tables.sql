@@ -1,0 +1,13 @@
+-- 이 서버가 읽는 원본 테이블 (Oracle)
+-- TB_LABEL, TB_PORTAL_THEME 은 cmj 참고 DB 스키마에 이미 있음. 아래 공통 코드 테이블은 ⚠️ 예시
+CREATE TABLE TB_COMM_CODE (
+    GRP_CD    VARCHAR2(30)  NOT NULL,   -- 예: EMP_STATUS, USER_TYPE
+    CODE      VARCHAR2(30)  NOT NULL,
+    LANG_CD   VARCHAR2(5)   NOT NULL,   -- EN / SW / FR / KO
+    CODE_NM   VARCHAR2(200) NOT NULL,
+    SORT_ORD  NUMBER(5)     DEFAULT 0,
+    USE_YN    CHAR(1)       DEFAULT 'Y' NOT NULL,
+    UPD_ID    VARCHAR2(50),
+    UPD_DT    TIMESTAMP,
+    CONSTRAINT PK_TB_COMM_CODE PRIMARY KEY (GRP_CD, CODE, LANG_CD)
+);
