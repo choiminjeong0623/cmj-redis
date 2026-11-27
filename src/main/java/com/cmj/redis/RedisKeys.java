@@ -10,7 +10,7 @@ package com.cmj.redis;
 public final class RedisKeys {
     private RedisKeys() {}
 
-    /** 다국어 라벨. 해시 — 라벨키 → 문구. LANG = EN, SW, FR, KO (✅ 영어·스와힐리어·불어·한국어) */
+    /** 다국어 라벨. 해시 — 라벨키 → 문구. LANG = EN, LO, FR, KO (✅ 영어·현지어·불어·한국어) */
     public static String label(String langCd) { return "label:" + langCd; }
 
     /** 정책 값. 해시 — LOGIN_MAX_FAIL, LOGIN_LOCK_MINUTES, MFA_MAX_FAIL, MFA_VALID_MINUTES (✅ 라벨로 관리) */
